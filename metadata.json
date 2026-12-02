@@ -1,0 +1,8 @@
+{
+  "name": "CrowdEcho – Predictive Crowd Intelligence",
+  "description": "Browser-based video analytics for anonymous person detection, ByteTrack-inspired tracking, zone flow analytics, and heuristic congestion-risk estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
